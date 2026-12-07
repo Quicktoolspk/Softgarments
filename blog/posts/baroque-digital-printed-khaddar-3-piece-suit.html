@@ -336,6 +336,64 @@
             text-underline-offset: 3px; transition: color .2s ease;
         }
         .article-body a.inline-link:hover { color: #8f4a58; }
+        .khaddar-winter-guide {
+            margin: 42px 0;
+            padding: clamp(24px, 5vw, 40px);
+            border: 1px solid rgba(167, 90, 105, .16);
+            border-radius: var(--radius-lg);
+            background: linear-gradient(145deg, #fffdfa 0%, #f8ece8 100%);
+            box-shadow: var(--shadow-md);
+        }
+        .khaddar-winter-guide__eyebrow {
+            display: inline-block;
+            margin-bottom: 8px;
+            color: var(--deep-rose);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: .16em;
+            text-transform: uppercase;
+        }
+        .article-body .khaddar-winter-guide h2 {
+            margin: 0 0 12px;
+            font-size: clamp(28px, 3.5vw, 38px);
+        }
+        .article-body .khaddar-winter-guide > p {
+            max-width: 720px;
+            margin-bottom: 24px;
+        }
+        .khaddar-winter-guide__grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+        }
+        .khaddar-winter-guide__card {
+            padding: 20px;
+            border: 1px solid rgba(167, 90, 105, .12);
+            border-radius: var(--radius-md);
+            background: rgba(255, 255, 255, .76);
+        }
+        .article-body .khaddar-winter-guide__card h3 {
+            margin: 0 0 8px;
+            font-size: 16px;
+        }
+        .article-body .khaddar-winter-guide__card p {
+            margin: 0;
+            font-size: 14px;
+            line-height: 1.75;
+        }
+        .khaddar-winter-guide__takeaway {
+            grid-column: 1 / -1;
+            border-color: transparent;
+            background: var(--deep-rose);
+        }
+        .article-body .khaddar-winter-guide__takeaway h3,
+        .article-body .khaddar-winter-guide__takeaway p {
+            color: #fff8f0;
+        }
+        @media (max-width: 600px) {
+            .khaddar-winter-guide__grid { grid-template-columns: 1fr; }
+            .khaddar-winter-guide__takeaway { grid-column: auto; }
+        }
         .back-button {
             display: inline-flex; align-items: center; gap: 8px; margin-top: 30px;
             padding: 12px 24px; background: var(--deep-rose); color: #fff;
@@ -713,6 +771,7 @@
                         <li><a href="#styling">How to Style a 3-Piece Digital Printed Khaddar Suit</a></li>
                         <li><a href="#pricing">Transparent Pricing &amp; Payment Options</a></li>
                         <li><a href="#mistakes">Common Mistakes to Avoid with Khaddar Suits</a></li>
+                        <li><a href="#heavy-khaddar-suit">Heavy Khaddar Suits for Winter</a></li>
                         <li><a href="#faq">Frequently Asked Questions</a></li>
                     </ol>
                 </div>
@@ -727,6 +786,34 @@
                     <li><strong>Sharp Digital Print Clarity:</strong> Modern digital printing allows intricate botanical, geometric, and heritage motifs to sit crisply on the textured weave without bleeding or stiffness.</li>
                     <li><strong>Durable Everyday Wear:</strong> Withstands regular seasonal wear and washing far better than delicate synthetic blends.</li>
                 </ul>
+
+                <section class="khaddar-winter-guide" id="heavy-khaddar-suit" aria-labelledby="heavy-khaddar-title">
+                    <span class="khaddar-winter-guide__eyebrow">A winter wardrobe essential</span>
+                    <h2 id="heavy-khaddar-title">Heavy Khaddar Suits: Warmth, Style &amp; What to Look For</h2>
+                    <p>Heavy Khaddar suits are a popular choice for winter wear in Pakistan. Their textured, substantial feel suits colder days, while printed and solid designs make them easy to style for everyday and casual outfits.</p>
+                    <div class="khaddar-winter-guide__grid">
+                        <div class="khaddar-winter-guide__card">
+                            <h3>Why Choose Heavy Khaddar?</h3>
+                            <p>Compared with lightweight summer fabrics, Khaddar often has a more substantial woven texture. It can feel comfortable in cool weather, though warmth depends on the fabric's actual weight, composition and construction.</p>
+                        </div>
+                        <div class="khaddar-winter-guide__card">
+                            <h3>Printed Khaddar Suit Designs</h3>
+                            <p>Printed Khaddar suits are available in floral, geometric and traditional patterns, as well as solid colors. A coordinated shirt, trouser and dupatta create an easy three-piece winter look.</p>
+                        </div>
+                        <div class="khaddar-winter-guide__card">
+                            <h3>Choosing the Best Khaddar for Winter</h3>
+                            <p>Check the fabric description, weight, composition and care instructions before buying. Consider the local weather and how you plan to wear the outfit, and inspect print clarity and stitching details where possible.</p>
+                        </div>
+                        <div class="khaddar-winter-guide__card">
+                            <h3>Everyday Winter Styling</h3>
+                            <p>Heavy Khaddar works well for relaxed daily wear, university or casual gatherings. Simple accessories and comfortable footwear let the fabric and print take centre stage.</p>
+                        </div>
+                        <div class="khaddar-winter-guide__card khaddar-winter-guide__takeaway">
+                            <h3>Find a Suit That Fits Your Winter</h3>
+                            <p>Women's winter Khaddar collections include many prints, colors and suit designs. Compare the details of each option rather than relying on the word “heavy” alone, since fabric thickness and warmth can vary between garments.</p>
+                        </div>
+                    </div>
+                </section>
 
                 <h2 id="inside-set">Inside the Baroque 3-Piece Digital Printed Khaddar Set</h2>
                 <p>

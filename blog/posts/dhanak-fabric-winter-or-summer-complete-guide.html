@@ -334,6 +334,72 @@
             text-underline-offset: 3px; transition: color .2s ease;
         }
         .article-body a.inline-link:hover { color: #8f4a58; }
+        .dhanak-overview {
+            margin: 48px 0;
+            padding: clamp(24px, 5vw, 44px);
+            border: 1px solid rgba(167, 90, 105, .16);
+            border-radius: var(--radius-lg);
+            background: linear-gradient(145deg, #fffdfa 0%, #f8ece8 100%);
+            box-shadow: var(--shadow-md);
+        }
+        .dhanak-overview__eyebrow {
+            display: inline-block;
+            margin-bottom: 8px;
+            color: var(--deep-rose);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: .16em;
+            text-transform: uppercase;
+        }
+        .article-body .dhanak-overview h2 {
+            margin: 0 0 12px;
+            font-size: clamp(28px, 3.5vw, 38px);
+        }
+        .article-body .dhanak-overview > p {
+            max-width: 720px;
+            margin-bottom: 24px;
+        }
+        .dhanak-overview__grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+        }
+        .dhanak-overview__card {
+            padding: 20px;
+            border: 1px solid rgba(167, 90, 105, .12);
+            border-radius: var(--radius-md);
+            background: rgba(255, 255, 255, .76);
+        }
+        .article-body .dhanak-overview__card h3 {
+            margin: 0 0 8px;
+            font-size: 16px;
+        }
+        .article-body .dhanak-overview__card p {
+            margin: 0;
+            font-size: 14px;
+            line-height: 1.75;
+        }
+        .article-body .dhanak-overview__card ul {
+            margin: 8px 0 0 18px;
+        }
+        .article-body .dhanak-overview__card li {
+            margin: 0 0 5px;
+            font-size: 14px;
+            line-height: 1.65;
+        }
+        .dhanak-overview__takeaway {
+            grid-column: 1 / -1;
+            border-color: transparent;
+            background: var(--deep-rose);
+        }
+        .article-body .dhanak-overview__takeaway h3,
+        .article-body .dhanak-overview__takeaway p {
+            color: #fff8f0;
+        }
+        @media (max-width: 600px) {
+            .dhanak-overview__grid { grid-template-columns: 1fr; }
+            .dhanak-overview__takeaway { grid-column: auto; }
+        }
         .back-button {
             display: inline-flex; align-items: center; gap: 8px; margin-top: 30px;
             padding: 12px 24px; background: var(--deep-rose); color: #fff;
@@ -805,6 +871,7 @@
                         <li><a href="#styling">How to Style Dhanak Suits in Winter</a></li>
                         <li><a href="#care">How to Care for Dhanak Fabric</a></li>
                         <li><a href="#faq">Frequently Asked Questions</a></li>
+                        <li><a href="#dhanak-overview">Dhanak Fabric: Features, Uses &amp; Seasonal Suitability</a></li>
                     </ol>
                 </div>
 
@@ -1179,6 +1246,76 @@
                     <summary>10. How should I wash a Dhanak suit?</summary>
                     <p>Follow the garment's care label. For delicate or embroidered designs, use an appropriate gentle cleaning method and avoid harsh treatment.</p>
                 </details>
+
+                <section class="dhanak-overview" id="dhanak-overview" aria-labelledby="dhanak-overview-title">
+                    <span class="dhanak-overview__eyebrow">The essentials</span>
+                    <h2 id="dhanak-overview-title">Dhanak Fabric: Features, Uses &amp; Seasonal Suitability</h2>
+                    <p>Dhanak is a popular fabric for Pakistani women's clothing, including winter suits and traditional outfits. It is available in a range of colors, prints and thicknesses, so its feel and warmth can vary by quality and composition.</p>
+                    <div class="dhanak-overview__grid">
+                        <div class="dhanak-overview__card">
+                            <h3>What Does It Feel Like?</h3>
+                            <p>Dhanak generally feels soft, smooth and slightly thick. Lighter varieties are available, while heavier options can feel warmer and more substantial.</p>
+                        </div>
+                        <div class="dhanak-overview__card">
+                            <h3>Is It Suitable for Winter?</h3>
+                            <p>Yes. Thicker Dhanak varieties are commonly chosen for winter because they can help retain warmth. They are often used for winter suits, kurtis and everyday traditional outfits.</p>
+                        </div>
+                        <div class="dhanak-overview__card">
+                            <h3>Common Uses</h3>
+                            <ul>
+                                <li>Women's winter suits and casual dresses.</li>
+                                <li>Semi-formal and traditional kurtis.</li>
+                                <li>Two-piece and three-piece outfits.</li>
+                                <li>Printed winter collections.</li>
+                            </ul>
+                        </div>
+                        <div class="dhanak-overview__card">
+                            <h3>Benefits</h3>
+                            <ul>
+                                <li>Soft and comfortable to wear.</li>
+                                <li>Available in attractive prints and colors.</li>
+                                <li>Suitable for cooler weather.</li>
+                                <li>Easy to style with traditional outfits.</li>
+                                <li>Comes in different thicknesses and qualities.</li>
+                            </ul>
+                        </div>
+                        <div class="dhanak-overview__card">
+                            <h3>Is It Good for Summer?</h3>
+                            <p>Thicker Dhanak may feel warm on hot days. Lightweight varieties can work in mild weather, but cotton and lawn are usually more comfortable choices for summer.</p>
+                        </div>
+                        <div class="dhanak-overview__card">
+                            <h3>How to Care for It</h3>
+                            <p>Follow the garment's care label. Use mild detergent, avoid excessive heat and iron at the recommended temperature to help maintain the fabric's quality.</p>
+                        </div>
+                        <div class="dhanak-overview__card dhanak-overview__takeaway">
+                            <h3>Before You Buy</h3>
+                            <p>Dhanak's fiber composition and thickness can vary by manufacturer. Check the product label and fabric weight to choose an option that suits the season and your comfort.</p>
+                        </div>
+                    </div>
+                    <div class="dhanak-overview__faq">
+                        <h3>Frequently Asked Questions</h3>
+                        <details class="faq-item">
+                            <summary>Is Dhanak fabric soft?</summary>
+                            <p>Yes. Dhanak is generally known for a soft, comfortable texture, though the feel can vary by quality.</p>
+                        </details>
+                        <details class="faq-item">
+                            <summary>Is Dhanak fabric thick or thin?</summary>
+                            <p>It is often medium-weight to thick, but its thickness varies depending on the quality and composition.</p>
+                        </details>
+                        <details class="faq-item">
+                            <summary>Is Dhanak fabric good for winter?</summary>
+                            <p>Yes. Thicker varieties are commonly used for winter clothing because they can help retain warmth.</p>
+                        </details>
+                        <details class="faq-item">
+                            <summary>Is Dhanak fabric cotton?</summary>
+                            <p>Not necessarily. Fiber composition can vary by manufacturer, so check the product label before purchasing.</p>
+                        </details>
+                        <details class="faq-item">
+                            <summary>Is Dhanak comfortable for daily wear?</summary>
+                            <p>Many varieties are suitable for everyday clothing because of their comfortable texture.</p>
+                        </details>
+                    </div>
+                </section>
 
                 <h2>Final Thoughts: Should You Choose Dhanak for Your Winter Wardrobe?</h2>
                 <p>

@@ -495,6 +495,72 @@
             font-weight: 700;
             color: var(--deep-rose);
         }
+        .dhanak-overview {
+            margin: 48px 0;
+            padding: clamp(24px, 5vw, 44px);
+            border: 1px solid rgba(167, 90, 105, .16);
+            border-radius: var(--radius-lg);
+            background: linear-gradient(145deg, #fffdfa 0%, #f8ece8 100%);
+            box-shadow: var(--shadow-md);
+        }
+        .dhanak-overview__eyebrow {
+            display: inline-block;
+            margin-bottom: 8px;
+            color: var(--deep-rose);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: .16em;
+            text-transform: uppercase;
+        }
+        .article .dhanak-overview h2 {
+            margin: 0 0 12px;
+            font-size: clamp(28px, 3.5vw, 38px);
+        }
+        .article .dhanak-overview > p {
+            max-width: 720px;
+            margin-bottom: 24px;
+        }
+        .dhanak-overview__grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+        }
+        .dhanak-overview__card {
+            padding: 20px;
+            border: 1px solid rgba(167, 90, 105, .12);
+            border-radius: var(--radius-md);
+            background: rgba(255, 255, 255, .76);
+        }
+        .article .dhanak-overview__card h3 {
+            margin: 0 0 8px;
+            font-size: 16px;
+        }
+        .article .dhanak-overview__card p {
+            margin: 0;
+            font-size: 14px;
+            line-height: 1.75;
+        }
+        .article .dhanak-overview__card ul {
+            margin: 8px 0 0;
+        }
+        .article .dhanak-overview__card li {
+            margin: 0 0 5px;
+            font-size: 14px;
+            line-height: 1.65;
+        }
+        .dhanak-overview__takeaway {
+            grid-column: 1 / -1;
+            border-color: transparent;
+            background: var(--deep-rose);
+        }
+        .article .dhanak-overview__takeaway h3,
+        .article .dhanak-overview__takeaway p {
+            color: #fff8f0;
+        }
+        @media (max-width: 600px) {
+            .dhanak-overview__grid { grid-template-columns: 1fr; }
+            .dhanak-overview__takeaway { grid-column: auto; }
+        }
         .article img {
             margin: 32px auto;
             border-radius: var(--radius-md);
@@ -1211,6 +1277,44 @@
                 <li>Follow the care instructions supplied for the actual garment.</li>
             </ul>
 
+            <section class="dhanak-overview" id="dhanak-overview" aria-labelledby="dhanak-overview-title">
+                <span class="dhanak-overview__eyebrow">The essentials</span>
+                <h2 id="dhanak-overview-title">Dhanak Fabric: Features, Uses &amp; Seasonal Suitability</h2>
+                <p>Dhanak is a popular clothing material for women's traditional outfits, winter suits and everyday wear. Its soft feel, varied designs and range of thicknesses make it a versatile option, especially for cooler weather.</p>
+                <div class="dhanak-overview__grid">
+                    <div class="dhanak-overview__card">
+                        <h3>What Is Dhanak Fabric?</h3>
+                        <p>Dhanak is commonly used in Pakistani women's winter collections. It comes in different textures and thicknesses, and its warmth and appearance depend on the fabric's composition and manufacturing quality.</p>
+                    </div>
+                    <div class="dhanak-overview__card">
+                        <h3>Is It for Winter or Summer?</h3>
+                        <p>Dhanak is generally better suited to winter and cooler weather because it is often thicker than lightweight summer fabrics. Lighter varieties may work in mild weather, while lawn and cotton are usually more comfortable on hot summer days.</p>
+                    </div>
+                    <div class="dhanak-overview__card">
+                        <h3>Benefits of Dhanak</h3>
+                        <ul>
+                            <li>Soft and comfortable texture.</li>
+                            <li>Available in attractive prints and colors.</li>
+                            <li>Suitable for winter and casual outfits.</li>
+                            <li>Easy to style with traditional clothing.</li>
+                            <li>Available in different qualities and thicknesses.</li>
+                        </ul>
+                    </div>
+                    <div class="dhanak-overview__card">
+                        <h3>What Can You Make with It?</h3>
+                        <p>Dhanak is commonly used for women's winter suits, kurtis, two-piece outfits, three-piece dresses and casual traditional clothing. Style it with trousers, shawls or a matching dupatta.</p>
+                    </div>
+                    <div class="dhanak-overview__card">
+                        <h3>How to Care for Dhanak</h3>
+                        <p>Follow the garment's care label. Use a gentle washing cycle, avoid harsh detergents and follow the recommended ironing temperature to help maintain its quality and appearance.</p>
+                    </div>
+                    <div class="dhanak-overview__card dhanak-overview__takeaway">
+                        <h3>Final Thought</h3>
+                        <p>Dhanak is a practical choice for comfortable winter clothing, with soft-feeling options and a variety of designs and thicknesses. Check the fabric's quality and weight before buying to make sure it suits the season.</p>
+                    </div>
+                </div>
+            </section>
+
             <h2 id="final">Final Thoughts</h2>
             <p>Choosing the right winter fabric should never be only about following a fashion trend. It should be about finding something that matches your comfort, personal style, weather and everyday needs.</p>
             <p>Premium Dhanak fabric is worth exploring if you are looking for winter outfit options with traditional Pakistani styling. Just remember to check the actual material, finishing and product details before making your decision.</p>
@@ -1234,6 +1338,7 @@
                     <li><a href="#care">Washing & Maintenance</a></li>
                     <li><a href="#mistakes">Common Mistakes</a></li>
                     <li><a href="#summary">Quick Summary</a></li>
+                    <li><a href="#dhanak-overview">Dhanak Fabric: Features, Uses &amp; Seasonal Suitability</a></li>
                     <li><a href="#final">Final Thoughts</a></li>
                 </ul>
             </div>

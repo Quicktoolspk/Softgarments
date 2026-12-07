@@ -482,6 +482,67 @@
         }
         .info-callout p { margin-bottom: 0; font-size: 15.5px; line-height: 1.75; }
 
+        /* Quick guide to popular soft fabrics */
+        .soft-guide {
+            margin: 34px 0;
+            padding: clamp(22px, 4vw, 36px);
+            background: linear-gradient(145deg, #fff 0%, #fbf1ed 100%);
+            border: 1px solid #f0e2dc;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+        }
+        .soft-guide-heading { text-align: center; margin-bottom: 28px; }
+        .soft-guide-eyebrow {
+            display: inline-block; margin-bottom: 8px; color: var(--deep-rose);
+            font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+        }
+        .soft-guide-heading h2 {
+            margin: 0 0 10px; font-size: clamp(26px, 3vw, 34px);
+        }
+        .soft-guide-heading p {
+            max-width: 650px; margin: 0 auto; font-size: 15px;
+        }
+        .soft-guide-fabrics {
+            display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px;
+        }
+        .soft-guide-card {
+            min-height: 150px; padding: 18px 16px;
+            background: rgba(255, 255, 255, .86); border: 1px solid #f0e4de;
+            border-radius: var(--radius-md); transition: transform .2s ease, box-shadow .2s ease;
+        }
+        .soft-guide-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+        .soft-guide-card h3 {
+            margin: 0 0 7px; color: var(--deep-rose); font-family: 'Cormorant Garamond', serif;
+            font-size: 21px; line-height: 1.2;
+        }
+        .soft-guide-card p { margin: 0; font-size: 13px; line-height: 1.65; }
+        .article-body .soft-guide-subtitle {
+            margin: 30px 0 12px !important; color: var(--ink);
+            font-family: 'Cormorant Garamond', serif; font-size: 24px !important;
+        }
+        .soft-guide-seasons { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+        .soft-guide-season {
+            padding: 18px 20px; border-radius: var(--radius-md);
+            background: rgba(255, 255, 255, .82); border-top: 3px solid var(--rose);
+        }
+        .soft-guide-season h3 { margin: 0 0 6px; font-size: 15px; color: var(--ink); }
+        .soft-guide-season p { margin: 0; font-size: 13px; line-height: 1.7; }
+        .soft-guide-tip {
+            margin-top: 16px; padding: 16px 18px; border-radius: var(--radius-md);
+            background: color-mix(in srgb, var(--rose-soft) 28%, white);
+            color: var(--ink-soft); font-size: 14px; line-height: 1.7;
+        }
+        .soft-guide-tip strong { color: var(--deep-rose); }
+        .soft-guide-faq { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        .soft-guide-faq details {
+            padding: 14px 16px; background: rgba(255, 255, 255, .82);
+            border: 1px solid #f0e4de; border-radius: var(--radius-sm);
+        }
+        .soft-guide-faq summary {
+            cursor: pointer; color: var(--ink); font-size: 13px; font-weight: 600; line-height: 1.5;
+        }
+        .soft-guide-faq details p { margin: 10px 0 0; font-size: 13px; line-height: 1.65; }
+
         /* Season cards (for "which fabric when") */
         .season-grid {
             display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
@@ -526,6 +587,8 @@
         @media (max-width: 640px) {
             .season-grid { grid-template-columns: 1fr; }
             .fabric-hero-grid { grid-template-columns: repeat(2, 1fr); }
+            .soft-guide-fabrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .soft-guide-seasons, .soft-guide-faq { grid-template-columns: 1fr; }
         }
         @media (max-width: 600px) {
             .fabric-table th, .fabric-table td { padding: 10px 12px; font-size: 13px; }
@@ -749,6 +812,90 @@
                     Understanding different <strong>soft fabric types</strong> can help you select clothes that suit your personal preferences, daily activities and seasonal requirements. Whether you are shopping for casual wear, office outfits, summer clothing or traditional Pakistani dresses, knowing about soft materials for clothes can make your shopping decisions easier.
                 </p>
 
+                <section class="soft-guide" id="soft-fabric-quick-guide" aria-labelledby="soft-guide-title">
+                    <div class="soft-guide-heading">
+                        <span class="soft-guide-eyebrow">Comfort, season &amp; style</span>
+                        <h2 id="soft-guide-title">A Quick Guide to Popular Soft Fabrics</h2>
+                        <p>Soft fabrics can feel smooth, light, stretchy or plush. Use this overview to find a material that fits your comfort needs, the weather and the outfit.</p>
+                    </div>
+
+                    <div class="soft-guide-fabrics">
+                        <article class="soft-guide-card">
+                            <h3>Cotton</h3>
+                            <p>Soft and breathable, making it a comfortable choice for everyday clothing.</p>
+                        </article>
+                        <article class="soft-guide-card">
+                            <h3>Lawn</h3>
+                            <p>Lightweight and airy, especially popular for summer dresses and outfits.</p>
+                        </article>
+                        <article class="soft-guide-card">
+                            <h3>Silk</h3>
+                            <p>Smooth and luxurious, with a gentle feel that suits elegant clothing.</p>
+                        </article>
+                        <article class="soft-guide-card">
+                            <h3>Chiffon</h3>
+                            <p>Sheer, light and flowy; often used in formal and occasion wear.</p>
+                        </article>
+                        <article class="soft-guide-card">
+                            <h3>Jersey</h3>
+                            <p>A flexible, stretchy knit that works well for relaxed casual wear.</p>
+                        </article>
+                        <article class="soft-guide-card">
+                            <h3>Velvet</h3>
+                            <p>Plush and soft to the touch, often chosen for winter and formal clothing.</p>
+                        </article>
+                        <article class="soft-guide-card">
+                            <h3>Modal</h3>
+                            <p>Smooth and lightweight, known for a soft feel and comfortable drape.</p>
+                        </article>
+                        <article class="soft-guide-card">
+                            <h3>Fleece</h3>
+                            <p>Warm and cozy, making it a practical option for colder weather.</p>
+                        </article>
+                    </div>
+
+                    <h3 class="soft-guide-subtitle">Choose by season</h3>
+                    <div class="soft-guide-seasons">
+                        <div class="soft-guide-season">
+                            <h3>Summer fabrics</h3>
+                            <p>Cotton, lawn, linen and modal are popular warm-weather choices. Their lightweight feel and breathability can help you stay comfortable in the heat.</p>
+                        </div>
+                        <div class="soft-guide-season">
+                            <h3>Winter fabrics</h3>
+                            <p>Fleece, velvet, wool and thicker knitted fabrics add warmth and a cozy feel when temperatures drop.</p>
+                        </div>
+                    </div>
+
+                    <h3 class="soft-guide-subtitle">Smooth cloth names for everyday clothing</h3>
+                    <div class="soft-guide-tip">
+                        <strong>Popular smooth fabrics:</strong> Silk and satin are known for their sleek finish and elegant drape. Modal, microfiber and high-quality cotton feel soft and smooth while offering comfortable options for everyday dresses, shirts and other clothing.
+                    </div>
+
+                    <div class="soft-guide-tip">
+                        <strong>How to choose:</strong> Consider texture, breathability, durability and what you plan to wear. Cotton and modal suit everyday outfits; silk and chiffon bring an elegant finish; fleece and velvet offer extra warmth. For sensitive skin, soft, breathable cotton is often a comfortable option.
+                    </div>
+
+                    <h3 class="soft-guide-subtitle">Frequently asked questions</h3>
+                    <div class="soft-guide-faq">
+                        <details>
+                            <summary>Which fabric is the softest for clothing?</summary>
+                            <p>Silk, modal and high-quality cotton are known for their smooth, soft textures.</p>
+                        </details>
+                        <details>
+                            <summary>Which soft fabric is best for summer?</summary>
+                            <p>Cotton and lawn are excellent summer options because they are lightweight and breathable.</p>
+                        </details>
+                        <details>
+                            <summary>Which fabric is best for sensitive skin?</summary>
+                            <p>Soft, breathable cotton is often a comfortable option for people with sensitive skin.</p>
+                        </details>
+                        <details>
+                            <summary>Which fabric is best for winter?</summary>
+                            <p>Fleece, wool, velvet and soft knitted fabrics are popular choices for winter clothing.</p>
+                        </details>
+                    </div>
+                </section>
+
                 <div class="quick-answer">
                     <strong>Quick Answer</strong>
                     <p>The 10 most commonly used soft fabrics for clothing are: <strong>cotton, viscose, modal, lyocell, linen, jersey knit, satin, silk, fleece and microfiber</strong>. Each has a different feel, drape and best-use case — cotton and modal for everyday softness, viscose and lyocell for flowing drape, linen for warm weather, fleece for warmth, and silk for luxury. Always check the actual composition and construction — two "cotton" garments can feel completely different.</p>
@@ -758,6 +905,7 @@
                     <h3>What's Inside This Guide</h3>
                     <ol>
                         <li><a href="#what-makes-soft">What Makes a Fabric Soft?</a></li>
+                        <li><a href="#soft-fabric-quick-guide">A Quick Guide to Popular Soft Fabrics</a></li>
                         <li><a href="#ten-fabrics">10 Soft Fabric Types for Clothes</a></li>
                         <li><a href="#comparison">Comparison of Soft Materials for Clothes</a></li>
                         <li><a href="#best-everyday">Which Soft Fabric Is Best for Everyday Clothing?</a></li>
