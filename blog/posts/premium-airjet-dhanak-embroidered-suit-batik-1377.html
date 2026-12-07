@@ -452,6 +452,18 @@
             letter-spacing: .02em; transition: background .2s ease, color .2s ease;
         }
         .keyword-tag:hover { background: var(--deep-rose); color: var(--white); }
+        .back-button {
+            display: inline-flex; align-items: center; gap: 8px; margin-top: 30px;
+            padding: 12px 24px; background: var(--deep-rose); color: #fff;
+            font-size: 13px; font-weight: 600; border-radius: 999px; text-decoration: none;
+            transition: background .25s ease, transform .25s var(--ease-out), box-shadow .25s ease;
+            box-shadow: 0 4px 16px rgba(167, 90, 105, .28);
+        }
+        .back-button:hover {
+            background: #8f4a58; transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(167, 90, 105, .36);
+        }
+        .back-button svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
 
         @media (max-width: 600px) {
             .product-infographic { grid-template-columns: 1fr; }
