@@ -469,6 +469,74 @@
         .season-card.winter .verdict { background: var(--deep-rose); color: #fff; }
         .season-card.summer .verdict { background: #f5ede9; color: var(--deep-rose); }
 
+        /* Dhanak seasonal guide */
+        .dhanak-season-guide {
+            margin: 38px 0;
+            padding: 30px;
+            border: 1px solid rgba(167, 90, 105, .14);
+            border-radius: var(--radius-lg);
+            background:
+                radial-gradient(circle at top right, rgba(216, 167, 177, .22), transparent 220px),
+                linear-gradient(145deg, #fffaf7 0%, #fbf2ee 100%);
+            box-shadow: var(--shadow-sm);
+        }
+        .dhanak-season-guide > h2 { margin: 0 0 14px; }
+        .dhanak-season-guide > p { margin-bottom: 22px; }
+        .dhanak-season-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 16px;
+            margin: 20px 0 26px;
+        }
+        .dhanak-season-card {
+            padding: 20px;
+            border-radius: var(--radius-md);
+            background: var(--white);
+            box-shadow: var(--shadow-sm);
+        }
+        .dhanak-season-card h3 {
+            margin: 0 0 8px;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 22px;
+            color: var(--deep-rose);
+        }
+        .dhanak-season-card p { margin: 0; font-size: 15.5px; line-height: 1.75; }
+        .dhanak-benefits {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px 14px;
+            margin: 14px 0 24px;
+            padding: 0;
+            list-style: none;
+        }
+        .dhanak-benefits li {
+            position: relative;
+            margin: 0;
+            padding: 12px 14px 12px 38px;
+            border-radius: var(--radius-sm);
+            background: rgba(255, 255, 255, .82);
+            color: var(--ink);
+            font-size: 14.5px;
+            line-height: 1.55;
+        }
+        .dhanak-benefits li::before {
+            content: "✓";
+            position: absolute;
+            left: 14px;
+            top: 11px;
+            color: var(--deep-rose);
+            font-weight: 700;
+        }
+        .dhanak-final-verdict {
+            margin: 0;
+            padding: 18px 20px;
+            border-left: 4px solid var(--deep-rose);
+            border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+            background: var(--white);
+            color: var(--ink) !important;
+            font-size: 16px !important;
+        }
+
         /* Checklist style */
         .checklist { list-style: none; margin: 20px 0 25px 0; padding: 0; }
         .checklist li {
@@ -494,6 +562,9 @@
 
         @media (max-width: 640px) {
             .season-grid { grid-template-columns: 1fr; }
+            .dhanak-season-guide { padding: 22px 18px; border-radius: var(--radius-md); }
+            .dhanak-season-grid,
+            .dhanak-benefits { grid-template-columns: 1fr; }
         }
         @media (max-width: 600px) {
             .product-infographic { grid-template-columns: 1fr; }
@@ -800,6 +871,38 @@
                 <p>
                     Some lighter fabrics sold under similar market descriptions may feel different, so always examine the actual fabric details. If you are shopping specifically for summer, choose a fabric designed for warm-weather comfort rather than relying on the name alone.
                 </p>
+
+                <section class="dhanak-season-guide" aria-labelledby="dhanak-season-guide-title">
+                    <h2 id="dhanak-season-guide-title">Dhanak Fabric: Is It Suitable for Winter or Summer?</h2>
+                    <p>
+                        Dhanak fabric is a popular clothing material known for its soft texture, comfortable feel, and slightly thick construction. It is commonly used for women's dresses, kurtis, and traditional outfits. Dhanak fabric is generally more suitable for winter and cooler weather because it provides better warmth than lightweight summer fabrics. However, depending on its thickness and composition, lighter varieties may also be comfortable during mild weather.
+                    </p>
+
+                    <div class="dhanak-season-grid">
+                        <div class="dhanak-season-card">
+                            <h3>Good for Winter?</h3>
+                            <p><strong>Yes.</strong> Dhanak fabric is a good choice for winter clothing. Its relatively thick texture helps provide warmth and comfort during cold days. It is commonly used for winter suits, casual dresses, and everyday outfits.</p>
+                        </div>
+                        <div class="dhanak-season-card">
+                            <h3>Suitable for Summer?</h3>
+                            <p>Thick Dhanak fabric is generally not ideal for hot summer weather because it may retain heat. However, lightweight varieties can be suitable for mild temperatures and indoor use.</p>
+                        </div>
+                    </div>
+
+                    <h3>Benefits of Dhanak Fabric</h3>
+                    <ul class="dhanak-benefits">
+                        <li>Soft and comfortable texture</li>
+                        <li>Suitable for winter outfits</li>
+                        <li>Available in different colors and designs</li>
+                        <li>Ideal for casual and everyday clothing</li>
+                        <li>Offers a stylish and traditional appearance</li>
+                    </ul>
+
+                    <h3>Final Verdict: Winter or Summer?</h3>
+                    <p class="dhanak-final-verdict">
+                        Dhanak fabric is primarily considered a winter fabric, especially when it comes in thicker varieties. If you are looking for comfortable and warm clothing during cold weather, Dhanak is a good option. For hot summer days, lightweight cotton or lawn fabric is generally a better choice.
+                    </p>
+                </section>
 
                 <h2 id="feel-texture">How Is Dhanak Fabric? Understanding Its Feel and Texture</h2>
                 <p>
