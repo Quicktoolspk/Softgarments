@@ -5,5 +5,6 @@
       "destination": "https://www.softgarments.com/",
       "statusCode": 301
     }
-  ]
+  ],
+  "cleanUrls": true
 }
