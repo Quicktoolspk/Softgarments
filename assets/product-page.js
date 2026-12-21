@@ -94,7 +94,7 @@
         function imageSrc(filename) {
             if (!filename) return '';
             if (filename.indexOf('/') > -1) return filename;
-            return (C.imageFolder || 'assets/images/collection/') + filename;
+            return (C.imageFolder || 'assets/images/COLLECTION/') + filename;
         }
 
         function fallbackSrc() {

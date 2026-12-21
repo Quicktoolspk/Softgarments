@@ -2,7 +2,7 @@
  * Softgarments — Collection page product list
  * ───────────────────────────────────────────
  * HOW TO ADD A NEW PRODUCT:
- * 1. Upload image to: assets/images/collection/  (e.g. 21.webp)
+ * 1. Upload image to: assets/images/COLLECTION/  (e.g. 21.webp)
  * 2. Copy one object below and paste at end of `products` array
  * 3. Update: id, name, price, compareAt (optional), category, image
  * 4. Save file — page updates automatically (no HTML edit needed)
@@ -13,7 +13,7 @@ window.SG_COLLECTION = {
     title: "Softgarments Collection '26",
     tagline: "Premium clothing · Nationwide COD",
     whatsapp: "923379022920",
-    imageFolder: "assets/images/collection/",
+    imageFolder: "assets/images/COLLECTION/",
     /* Fallback images used until you upload to collection/ folder */
     imageFallbacks: [
         "assets/images/products/01-everyday-comfort-bra.webp",
